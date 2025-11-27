@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<title>Clean&Co</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color:#5fa8e8;
+    color:white;
+}
+header {
+    background-color:#0f4c81;
+    text-align:center;
+    padding:40px 20px;
+}
+header img {
+    width:200px;
+}
+.section {
+    max-width:800px;
+    margin:30px auto;
+    background-color:#5fa8e8;
+    padding:25px;
+    border-radius:10px;
+}
+h2 {
+    text-align:center;
+}
+ul {
+    list-style:none;
+    padding:0;
+}
+footer {
+    text-align:center;
+    padding:20px;
+    background-color:#0f4c81;
+}
+</style>
+</head>
+<body>
+
+<header>
+<img src="data:image/jpeg;base64,DoPUd8/5/z7UY67scHjFH5ikPPcD+tAC849uvrxSEcjIIoGOOePrRjHTrQAZyeeP...T+dIQeO2OtLxx09h1oOCM/1/wD1UAHTqP8A61JnGcnn604beRj8Pak/QH0oA//Z">
+<h1>CLEAN&CO</h1>
+</header>
+
+<div class="section">
+<p><strong>Clean&Co</strong> pruža profesionalne usluge čišćenja za poslovne i privatne prostore. Naš tim koristi moderna sredstva, profesionalnu opremu i učinkovite metode čišćenja.</p>
+</div>
+
+<div class="section">
+<h2>Naše usluge</h2>
+<ul>
+<li>Čišćenje poslovnih prostora</li>
+<li>Čišćenje poslije radova</li>
+<li>Generalno čišćenje</li>
+<li>Redovno održavanje</li>
+<li>Kemijsko čišćenje stolica i taburea</li>
+<li>Nano premaz protiv kamenca – tuš kabine i pipe</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Cjenik usluga</h2>
+
+<h3>OSNOVNO ČIŠĆENJE (1–2,5 sata)</h3>
+<ul>
+<li>0–50 m² — 60 EUR</li>
+<li>50–100 m² — 100 EUR</li>
+<li>100–150 m² — 200 EUR</li>
+<li>Više od 150 m² — cijena po dogovoru</li>
+<li><strong>Cijene variraju</strong></li>
+</ul>
+
+<h3>GENERALNO ČIŠĆENJE (3–5 sati)</h3>
+<ul>
+<li>0–50 m² — 230 EUR</li>
+<li>50–100 m² — 430 EUR</li>
+<li>100–150 m² — 700 EUR</li>
+<li>Više od 150 m² — cijena po dogovoru</li>
+<li><strong>Cijene variraju</strong></li>
+</ul>
+
+<h3>DODATNE USLUGE</h3>
+<ul>
+<li>Čišćenje pećnice — 15 EUR</li>
+<li>Čišćenje hladnjaka — 15 EUR</li>
+<li>Čišćenje balkona/lođe — 1.50 EUR/m²</li>
+<br>
+<li>Keramički premaz:</li>
+<li>Glava tuša — 7 EUR</li>
+<li>Tuš kabina — 7 EUR/m²</li>
+<li>Pipa — 5 EUR</li>
+<br>
+<li>Dubinsko pranje:</li>
+<li>Fotelja — 10 EUR</li>
+<li>Tabure — 5 EUR</li>
+<li>Kuhinjska stolica (sjedalo) — 3 EUR</li>
+<li>Kuhinjska stolica s naslonom — 4 EUR</li>
+<li>Kuhinjska stolica tapecirana — 5 EUR</li>
+<li>Uredska stolica — 6 EUR</li>
+</ul>
+</div>
+
+<footer>
+<p><strong>Naziv:</strong> Clean&Co</p>
+<p><strong>OIB:</strong> 69400594754</p>
+<p><strong>Mail:</strong> cleanandco1212@gmail.com</p>
+<p><strong>Mobitel:</strong> +385953703195</p>
+</footer>
+
+</body>
+</html>
